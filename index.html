@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Management System</title>
+    <!-- Link to the custom CSS file -->
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <header class="header">
+            <h1 class="text-3xl font-bold">🏥 Patient Record Management</h1>
+            <p class="subtitle">A simple, pure JavaScript Data Structure Simulation.</p>
+        </header>
+
+        <section class="card management-panel">
+            <h2 class="section-title">Patient Data Entry</h2>
+            <form id="patientForm" class="form-grid">
+                <input type="number" id="patientId" placeholder="ID (Required for all actions)" required min="1">
+                <input type="text" id="patientName" placeholder="Name (Required for Add)">
+                <input type="number" id="patientAge" placeholder="Age (Required for Add)" min="1">
+                <input type="text" id="patientDisease" placeholder="Disease (Required for Add)">
+            </form>
+
+            <!-- Status and Error Message Container -->
+            <div id="statusMessage" class="message-container"></div>
+
+            <div class="button-group">
+                <button id="addButton" onclick="addPatient()">Add Patient</button>
+                <button id="searchButton" onclick="searchPatient()">Search Patient (by ID)</button>
+                <button id="deleteButton" onclick="deletePatient()">Delete Patient (by ID)</button>
+                <button id="displayButton" onclick="displayPatients()">Display All Patients</button>
+            </div>
+        </section>
+
+        <section class="card patient-display-panel">
+            <h2 class="section-title">Patient Records</h2>
+            <div id="patientRecords" class="records-container">
+                <!-- Patient records will be dynamically inserted here -->
+                <p class="initial-message">Use "Display All Patients" to view current records.</p>
+            </div>
+        </section>
+    </div>
+
+    <!-- Link to the JavaScript logic file -->
+    <script src="script.js"></script>
+</body>
+</html>
